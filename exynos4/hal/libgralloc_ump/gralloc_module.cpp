@@ -55,6 +55,7 @@
 #include "s5p_fimc.h"
 #include "exynos_mem.h"
 #include "graphics.h"
+#include "samsung_gralloc.h"
 static pthread_mutex_t s_map_lock = PTHREAD_MUTEX_INITIALIZER;
 static pthread_mutex_t sMapLock = PTHREAD_MUTEX_INITIALIZER;
 

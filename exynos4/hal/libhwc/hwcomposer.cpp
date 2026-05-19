@@ -22,6 +22,7 @@
 
 #include "hwcomposer.h"
 #include "hwcomposer_vsync.h"
+#include "../libgralloc_ump/samsung_gralloc.h"
 
 const size_t BURSTLEN_BYTES = 16 * 8;
 const size_t MAX_PIXELS = 12 * 1024 * 1000;
