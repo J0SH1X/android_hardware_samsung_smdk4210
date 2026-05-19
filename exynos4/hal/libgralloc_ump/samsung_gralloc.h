@@ -1,0 +1,10 @@
+/* SAMSUNG */
+#define GRALLOC_USAGE_PRIVATE_NONECACHE 0x00800000
+
+#define GRALLOC_USAGE_HW_FIMC1          0x01000000
+#define GRALLOC_USAGE_HW_ION            0x02000000
+#define GRALLOC_USAGE_YUV_ADDR          0x04000000
+#define GRALLOC_USAGE_CAMERA            0x08000000
+
+/* SEC Private usage  for Overlay path at HWC */
+#define GRALLOC_USAGE_HWC_HWOVERLAY     0x20000000
