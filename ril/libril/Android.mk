@@ -67,7 +67,7 @@ LOCAL_C_INCLUDES += external/nanopb-c
 LOCAL_C_INCLUDES += $(LOCAL_PATH)/../include
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
 
-LOCAL_MODULE:= libril
+LOCAL_MODULE:= libril_samsung
 LOCAL_SANITIZE := integer
 
 include $(BUILD_SHARED_LIBRARY)
