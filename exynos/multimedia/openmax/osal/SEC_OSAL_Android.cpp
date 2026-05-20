@@ -36,6 +36,7 @@
 #include <media/hardware/HardwareAPI.h>
 #include <hardware/hardware.h>
 #include <media/hardware/MetadataBufferType.h>
+#include "../../../../exynos4/hal/libgralloc_ump/samsung_gralloc.h"
 
 #include "SEC_OSAL_Semaphore.h"
 #include "SEC_OMX_Baseport.h"
