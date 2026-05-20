@@ -15,6 +15,10 @@ LOCAL_SRC_FILES := \
 	SEC_OSAL_Library.c \
 	SEC_OSAL_Log.c
 
+ifneq ($(TARGET_SPECIFIC_HEADER_PATH),)
+LOCAL_C_INCLUDES += $(addprefix $(TOP)/, $(TARGET_SPECIFIC_HEADER_PATH))
+endif
+
 LOCAL_PRELINK_MODULE := false
 LOCAL_MODULE := libsecosal
 
