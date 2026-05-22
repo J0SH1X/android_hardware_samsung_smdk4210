@@ -13,8 +13,8 @@ LOCAL_C_INCLUDES += $(LOCAL_PATH)/../include \
 LOCAL_SRC_FILES:= \
 	SecCamera.cpp SecCameraHWInterface.cpp
 
-LOCAL_SHARED_LIBRARIES:= libutils libcutils libbinder liblog libcamera_client libhardware
-
+LOCAL_SHARED_LIBRARIES:= libutils libcutils libbinder liblog libhardware
+LOCAL_STATIC_LIBRARIES := android.hardware.camera.common@1.0-helper
 ifeq ($(TARGET_SOC), exynos4210)
 LOCAL_SHARED_LIBRARIES += libs5pjpeg
 LOCAL_CFLAGS += -DSAMSUNG_EXYNOS4210
@@ -38,6 +38,7 @@ LOCAL_MODULE := camera.$(TARGET_BOARD_PLATFORM)
 
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_RELATIVE_PATH := hw
+LOCAL_VENDOR_MODULE := true
 
 include $(BUILD_SHARED_LIBRARY)
 

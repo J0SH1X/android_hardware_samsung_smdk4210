@@ -16,6 +16,7 @@ LOCAL_SHARED_LIBRARIES:= liblog libutils libbinder
 LOCAL_MODULE:= libfimg
 
 LOCAL_PRELINK_MODULE := false
+LOCAL_VENDOR_MODULE := true
 
 LOCAL_CFLAGS := -Wno-error
 
