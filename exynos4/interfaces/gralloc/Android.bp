@@ -29,5 +29,13 @@ cc_library_static {
     cflags: ["-Wall", "-Wextra", "-Wno-error"],
     export_include_dirs: ["."],
     whole_static_libs: ["libgrallocusage"],
+    shared_libs: [
+        "libbase",
+        "libcutils",
+        "libhardware",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
     vendor: true,
 }
